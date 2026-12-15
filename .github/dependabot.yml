@@ -16,3 +16,5 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "Umbraco.Cms.*"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "Umbraco.Community.Templates.UmBootstrap"
+        update-types: ["version-update:semver-major"]
